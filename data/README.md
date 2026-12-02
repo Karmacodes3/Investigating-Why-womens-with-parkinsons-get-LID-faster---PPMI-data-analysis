@@ -43,8 +43,7 @@ Downloaded but **not used**:
 - **The in-clinic REM Sleep Behavior Disorder Questionnaire was not available.** The
   non-motor block is therefore MoCA + SCOPA-AUT only. The code adds the RBDSQ
   automatically if a file named `REM_Sleep_Behavior_Disorder*.csv` is present.
-- **The files come from three pull dates** (28 Aug, 5 Sep and 16 Nov 2026, plus 23 Oct for
-  DTI). Final results should come from a single pull.
+
 
 ## Checksums
 
