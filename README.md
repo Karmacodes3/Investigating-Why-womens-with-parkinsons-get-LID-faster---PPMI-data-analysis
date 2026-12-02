@@ -103,7 +103,7 @@ treatment started, and doses double-counted at prescription changeovers.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). A manuscript is in preparation.
+See [`CITATION.cff`](CITATION.cff). 
 
 ## PPMI acknowledgement
 
