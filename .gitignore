@@ -1,0 +1,17 @@
+# PPMI participant-level data must never be committed (Data Use Agreement)
+data/raw/*
+data/*.csv
+*.csv.gz
+# everything the scripts write
+output/
+*.pkl
+*.npy
+*.rds
+*.log
+# participant-level results
+*oof_risk*.csv
+msm_val*.csv
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+!data/raw/.gitkeep

@@ -1,0 +1,14 @@
+name: ppmi-lid
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy>=2.0
+  - pandas>=2.2
+  - scipy>=1.13
+  - scikit-learn>=1.5
+  - scikit-survival>=0.23
+  - statsmodels>=0.14
+  - lifelines>=0.29
+  - mlxtend>=0.23
+  - r-base>=4.3
+  - r-msm>=1.7

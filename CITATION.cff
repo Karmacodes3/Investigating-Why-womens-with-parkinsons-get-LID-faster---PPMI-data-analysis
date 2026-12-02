@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below. Edit author details before publishing."
+title: "Simple clinical prediction of levodopa-induced dyskinesia: biomarkers, machine learning and measurement in PPMI"
+authors:
+  - family-names: "K."
+    given-names: "Rohan"
+version: 0.1.0
+date-released: 2026-12-02
+license: MIT
+keywords: [Parkinson's disease, levodopa-induced dyskinesia, PPMI, prediction, incremental value, hidden Markov model]

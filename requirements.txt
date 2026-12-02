@@ -1,0 +1,13 @@
+# Python 3.11+ (developed on 3.13)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+scikit-survival>=0.23
+statsmodels>=0.14
+lifelines>=0.29
+mlxtend>=0.23
+# Versions used for the results in RESULTS.md:
+# numpy 2.5.3, pandas 2.3.3, scipy 1.18.1, scikit-learn 1.9.1, scikit-survival 0.28.0,
+# statsmodels 0.15.0, lifelines 0.30.3, mlxtend 0.25.0
+# R 4.3.3 with msm 1.7.1 for the validation step (analysis/msm_validation_*.R)
