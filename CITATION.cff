@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below. Edit author details before publishing."
 title: "Simple clinical prediction of levodopa-induced dyskinesia: biomarkers, machine learning and measurement in PPMI"
 authors:
-  - family-names: "K."
+  - family-names: "YOUR-SURNAME"
     given-names: "Rohan"
 version: 0.1.0
 date-released: 2026-12-02
